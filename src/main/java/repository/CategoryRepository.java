@@ -1,11 +1,9 @@
 package repository;
 
-import entities.Book;
 import entities.Category;
+import utils.DbConnection;
 
 import java.sql.*;
-import java.time.LocalDateTime;
-import java.time.format.DateTimeFormatter;
 import java.util.ArrayList;
 import java.util.List;
 

@@ -3,8 +3,8 @@ package repository;
 import entities.Book;
 import entities.Profile;
 import entities.StudentBook;
-import enums.ProfileStatus;
 import enums.StudentBookStatus;
+import utils.DbConnection;
 
 import java.sql.*;
 import java.util.ArrayList;

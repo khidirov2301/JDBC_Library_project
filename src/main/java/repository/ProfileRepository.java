@@ -3,9 +3,9 @@ package repository;
 import entities.Profile;
 import enums.ProfileRole;
 import enums.ProfileStatus;
+import utils.DbConnection;
 
 import java.sql.*;
-import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
